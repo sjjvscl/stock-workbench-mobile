@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>交易工作台 · 2026-11-03</title>
+<title>交易工作台 · 2026-12-17</title>
 <style>
 :root{
   --bg:#f4f5f7; --card:#fff; --line:#e2e5ea; --ink:#1a1d21; --dim:#6b7280;
@@ -87,29 +87,29 @@ body{background:var(--bg);color:var(--ink);
 <div class="top">
   <div class="r1">
     <span class="brand">交易工作台</span>
-    <span class="date"><b>2026-11-03</b> 收盘</span>
-    <span class="act">空仓 / 极小仓试错</span>
+    <span class="date"><b>2026-12-17</b> 收盘</span>
+    <span class="act">落袋控仓(≤30%)</span>
   </div>
-  <div class="kpis"><span class="k"><i>周期</i><b class="s-dn">④ 主跌期</b></span><span class="k"><i>涨停</i><b class="up">48</b></span><span class="k"><i>跌停</i><b class="dn">17</b></span><span class="k"><i>涨/跌</i><b class="norm">2023 / 3045</b></span><span class="k"><i>成交</i><b class="norm">1.70 万亿</b></span><span class="k"><i>最高板</i><b class="up">4 板</b></span></div>
-  <div class="tabs"><button class="tab on" data-k="cycle">决策台<span>11-04 08:59</span></button><button class="tab" data-k="lite">全景<span>11-04 08:05</span></button><button class="tab" data-k="pool">个股池<span>11-04 09:05</span></button><button class="tab" data-k="theme">题材角色<span>11-04 08:53</span></button></div>
+  <div class="kpis"><span class="k"><i>周期</i><b class="s-dn">③ 高位震荡期 / 退潮前兆</b></span><span class="k"><i>涨停</i><b class="up">47</b></span><span class="k"><i>跌停</i><b class="dn">8</b></span><span class="k"><i>涨/跌</i><b class="norm">2551 / 2451</b></span><span class="k"><i>成交</i><b class="norm">1.35 万亿</b></span><span class="k"><i>最高板</i><b class="up">4 板</b></span></div>
+  <div class="tabs"><button class="tab on" data-k="cycle">决策台<span>12-18 09:53</span></button><button class="tab" data-k="lite">全景<span>12-18 09:37</span></button><button class="tab" data-k="pool">个股池<span>12-18 10:28</span></button><button class="tab" data-k="theme">题材角色<span>12-18 10:28</span></button></div>
 </div>
 
 <div class="view"><section class="pane on" data-k="cycle"><iframe title="周期决策台" data-src="cycle_workbench.html?emb=1" loading="lazy" referrerpolicy="no-referrer"></iframe></section><section class="pane" data-k="lite"><iframe title="工作台 精简版" data-src="index.html" loading="lazy" referrerpolicy="no-referrer"></iframe></section><section class="pane" data-k="pool"><iframe title="三模型逐日个股池" data-src="pool.html" loading="lazy" referrerpolicy="no-referrer"></iframe></section><section class="pane" data-k="theme"><iframe title="题材角色标注" data-src="theme.html" loading="lazy" referrerpolicy="no-referrer"></iframe></section></div>
 
 <div class="why" id="why">
   <div class="why-h">今日为什么这么定性<button class="x" onclick="closeWhy()">收起</button></div>
-  <div class="sig">跌停17只 vs 涨停48只、开板比例44%、涨跌比0.66——亏钱效应主导，接力补涨皆危险。</div>
-  <ol class="todo"><li>切新题材一日游(仅前排)</li><li>老题材连跌两天尾盘再博反弹</li><li>不抢盘中反弹</li><li>单笔亏≥2%当日停手</li><li>别乱试抖音新战法</li></ol>
+  <div class="sig">涨停47只、最高4板、跌停8只、开板比例47%——龙头已高、中位亏钱效应起，落袋为安，等低位补涨或切换。</div>
+  <ol class="todo"><li>高位不重仓接力</li><li>低位补涨(龙头不死前提下)</li><li>不博穿越</li><li>控仓≤30%</li><li>单笔亏≥2%当日停手</li></ol>
   <div class="foot">
-    速览数字取自 2026-11-03 收盘快照 data_20261103.json；四个页签各自带日期切换与完整明细，本页不重复。
+    速览数字取自 2026-12-17 收盘快照 data_20261217.json；四个页签各自带日期切换与完整明细，本页不重复。
     个股池页的跌停家数用本地日线扫描，与快照可能差 0~2 只，属口径差异、两者都不算错。
-    构建 2026-11-04 09:05。红涨绿跌。单笔亏损达总资金 2% 当日停手。
+    构建 2026-12-18 10:28。红涨绿跌。单笔亏损达总资金 2% 当日停手。
   </div>
 </div>
 <button class="fab" id="fab" onclick="openWhy()">?</button>
 
 <script>
-var STAMP = {"date": "20261103", "stage": "④ 主跌期", "zt": 48, "dt": 17};
+var STAMP = {"date": "20261217", "stage": "③ 高位震荡期 / 退潮前兆", "zt": 47, "dt": 8};
 var KEY = 'wb_hub_tab_v1';
 
 function activate(k){
